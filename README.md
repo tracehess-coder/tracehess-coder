@@ -24,12 +24,32 @@ Helps nonprofit managers find the right volunteer for a shift by typing a reques
 
 Python, pandas, LangGraph, OpenAI API, pytest
 
+### [Ad Targeting Model](https://github.com/tracehess-coder/ad-targeting-model)
+
+Predicts which mobile ads will get clicks and works out which ones are worth buying.
+
+- Targeting the best ads raises ROI from 3.5 to 6.8
+- Compares decision trees, XGBoost, and logistic regression on over 84,000 ad views
+- Turns the predictions into a plan for splitting a $1,000 budget
+
+R, XGBoost, rpart, ggplot2, R Markdown
+
+### [Training Program Experiment](https://github.com/tracehess-coder/training-program-experiment)
+
+Works out whether two new versions of a company training course beat the current one.
+
+- Finds that the obvious comparison was misleading, then fixes it using each office's own history
+- Measures the effect with difference-in-differences, then checks it several other ways
+- Recommends one program and a staged rollout
+
+Python, pandas, statsmodels, matplotlib
+
 ## Skills
 
 - **AI:** LLMs, agents, RAG, prompt design, LLM evaluation
-- **Machine learning and statistics:** classification, predictive modeling, hypothesis testing, causal inference
+- **Machine learning and statistics:** classification, predictive modeling, experiment analysis, causal inference, hypothesis testing
 - **Languages:** Python, SQL, R
-- **Tools:** LangGraph, LangChain, OpenAI API, scikit-learn, pandas, Streamlit
+- **Tools:** LangGraph, LangChain, OpenAI API, scikit-learn, XGBoost, pandas, statsmodels, Streamlit, pytest
 
 ## Background
 
